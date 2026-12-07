@@ -35,6 +35,11 @@ with QingyuClient("http://127.0.0.1:8000", read_token) as client:
 
 Defaults match the gateway: 50 for conversation observations, 100 for nodes and attachment observations.
 
+## Cookbook
+
+More recipes — manual cursor paging, scoped walks, attachment observations, keyword search, and what this client
+intentionally does not do — are in [docs/COOKBOOK.md](docs/COOKBOOK.md).
+
 ## Tests
 
 ```bash
