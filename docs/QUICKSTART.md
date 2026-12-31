@@ -1,5 +1,7 @@
 # Quickstart: import a ChatGPT export and query it
 
+[简体中文](QUICKSTART_zh.md)
+
 This walks a new Gateway from clone to a ChatGPT export you can query. Every curl talks to `http://127.0.0.1:8000`. The paths, status codes, and JSON shapes below are the ones implemented in `gateway/app` (`api_import.py`, `api_evidence.py`, `evidence/schemas.py`, `importers/status.py`). Host binding, TLS, volumes, and backups are in [DEPLOYMENT.md](DEPLOYMENT.md). Windows commands and token rotation are in [gateway/README.md](../gateway/README.md).
 
 You need Python 3.12, PostgreSQL 16, and a ChatGPT data-export zip whose file name ends in `.zip` and that contains `conversations.json`. The default database path is Docker Compose v2 (`docker compose up -d db` below).

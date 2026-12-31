@@ -64,7 +64,7 @@
 
 ## 快速开始（Gateway）
 
-从克隆到第一次证据查询的步骤见 [docs/QUICKSTART.md](docs/QUICKSTART.md)（英文）。
+从克隆仓库、导入 ChatGPT 数据到查询证据、追加消息和接入 MCP，请参阅 [Gateway 中文快速入门](docs/QUICKSTART_zh.md)（[English](docs/QUICKSTART.md)）。
 
 需要 Python 3.12 和 PostgreSQL 16。以下步骤已在 Linux + 本地 PostgreSQL 16 上验证；`docker compose` 一步供方便使用。
 
